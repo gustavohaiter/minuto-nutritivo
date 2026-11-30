@@ -1,44 +1,44 @@
-# OS BENEFÍCIOS DA BERINJELA
+# OS BENEFÍCIOS DO CAFÉ
 Tipo: educativo
-Miniatura: 1 | A VERDADE SOBRE A BERINJELA EMAGRECER
+Miniatura: 1 | CAFÉ: DE VILÃO A UM DOS MELHORES HÁBITOS
 
 ## Cena 01
-- narracao: A berinjela virou fama de emagrecedora, de remédio natural pra colesterol. Vou contar o que ela realmente faz, e o que é exagero.
-- imagem_busca: eggplant aubergine purple vegetable
+- narracao: Durante anos disseram que café fazia mal ao coração. Hoje é um dos alimentos mais estudados do mundo — e o resultado foi quase o oposto.
+- imagem_busca: coffee cup black brewed drink
 - curto: sim
 
 ## Cena 02
-- narracao: O que ela tem de mais interessante está na casca: a nasunina, o pigmento que dá aquele roxo profundo. É um antioxidante estudado principalmente pela proteção das membranas das células. Descascar é perder o melhor.
-- imagem_busca: eggplant purple skin close up vegetable
-
-## Cena 03
-- narracao: Ela também tem bastante fibra e muita água, com pouquíssima caloria. Isso dá saciedade e volume no prato. É daí que vem a fama de ajudar na dieta, e essa parte é verdade.
-- imagem_busca: eggplant slices grilled vegetable plate
-
-## Cena 04
-- narracao: Água de berinjela não derrete gordura nem substitui tratamento pra colesterol. O efeito real é pequeno — ela ajuda, mas não faz milagre.
-- imagem_busca: eggplant water glass preparation
+- narracao: Estudos populacionais associam o consumo moderado, três a quatro xícaras por dia, a risco menor de doença cardíaca, diabetes e problemas no fígado.
+- imagem_busca: coffee beans roasted close up
 - curto: sim
 
+## Cena 03
+- narracao: E o interessante: boa parte disso não vem da cafeína. O café é uma das maiores fontes de antioxidantes da dieta ocidental, principalmente ácidos clorogênicos. Por isso o descafeinado também aparece nos estudos.
+- imagem_busca: coffee grounds powder texture
+
+## Cena 04
+- narracao: A cafeína entra na parte do foco: ela bloqueia o sinal de cansaço no cérebro. E há pesquisas ligando o consumo regular a menor risco de doenças neurodegenerativas com o avançar da idade.
+- imagem_busca: person drinking coffee morning routine
+
 ## Cena 05
-- narracao: E tem um detalhe que atrapalha muita gente: a berinjela é uma esponja. Ela absorve óleo de um jeito impressionante. Frita, ela deixa de ser leve e vira uma das coisas mais gordurosas do prato.
-- imagem_busca: eggplant absorbing oil frying pan
+- narracao: Agora o erro mais comum: água fervendo. Água a 100 graus queima o pó e extrai o amargo. O ideal é entre 90 e 96 graus. Desligue o fogo e espere uns 30 segundos antes de despejar. Só isso muda o sabor.
+- imagem_busca: pouring water coffee filter brewing
 
 ## Cena 06
-- narracao: A solução: salgue as fatias e deixe descansar uns 30 minutos antes de cozinhar. Sai água, a estrutura fecha e ela absorve muito menos óleo. Depois é só enxugar e assar ou grelhar.
-- imagem_busca: salting eggplant slices kitchen preparation
+- narracao: E guarde o pó em pote fechado, fora da geladeira. Café absorve cheiro e umidade como esponja. Geladeira é o pior lugar possível.
+- imagem_busca: coffee storage jar kitchen counter
 
 ## Cena 07
-- narracao: Esse mesmo truque tira o amargor. E, na hora de comprar, prefira as firmes e pesadas, com a casca brilhante. Murcha e opaca é berinjela velha, e é a que mais amarga.
-- imagem_busca: choosing eggplant market fresh vegetable
+- narracao: Uma dica de rotina: cafeína dura horas no corpo. Se você dorme mal, corte o café depois das duas da tarde. Não é o café que atrapalha o sono, é o horário dele.
+- imagem_busca: clock afternoon coffee cup table
 
 ## Cena 08
-- narracao: Um aviso: ela é da família do tomate e pimentão, e alguns têm sensibilidade digestiva a esse grupo. Nunca coma crua — precisa ser cozida.
+- narracao: Avisos: grávidas devem limitar cafeína e falar com o médico — arritmia ou pressão descontrolada também. O problema quase nunca é o café, é o açúcar nele.
 - imagem_busca: doctor consultation patient talking
 - aviso_tela: Conteúdo informativo. Não substitui orientação médica.
 - curto: sim
 
 ## Cena 09
-- narracao: Então: não descasca, salga antes, e assa em vez de fritar. Ela é boa de verdade, só não é milagre.
-- imagem_busca: roasted eggplant dish plate vegetable
+- narracao: Até quatro xícaras, água quente mas não fervendo, e nada depois das duas. O café saiu de vilão e virou um dos melhores hábitos que você já tinha.
+- imagem_busca: coffee cup morning light kitchen
 - curto: sim
