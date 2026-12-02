@@ -1,44 +1,44 @@
-# OS BENEFÍCIOS DO CAFÉ
+# OS BENEFÍCIOS DA BATATA-DOCE
 Tipo: educativo
-Miniatura: 1 | CAFÉ: DE VILÃO A UM DOS MELHORES HÁBITOS
+Miniatura: 1 | O JEITO DE COZINHAR MUDA TUDO NA BATATA-DOCE
 
 ## Cena 01
-- narracao: Durante anos disseram que café fazia mal ao coração. Hoje é um dos alimentos mais estudados do mundo — e o resultado foi quase o oposto.
-- imagem_busca: coffee cup black brewed drink
+- narracao: Ela virou símbolo de dieta e academia. Mas o jeito como você cozinha muda completamente o efeito dela no corpo — e quase ninguém sabe disso.
+- imagem_busca: sweet potato orange flesh root vegetable
 - curto: sim
 
 ## Cena 02
-- narracao: Estudos populacionais associam o consumo moderado, três a quatro xícaras por dia, a risco menor de doença cardíaca, diabetes e problemas no fígado.
-- imagem_busca: coffee beans roasted close up
-- curto: sim
+- narracao: Primeiro: nem toda batata-doce é igual. A de polpa alaranjada é riquíssima em betacaroteno, que vira vitamina A. A de polpa branca ou amarela, mais comum no Brasil, tem bem menos. A roxa tem antocianinas, igual às frutas escuras.
+- imagem_busca: sweet potato varieties purple orange white
 
 ## Cena 03
-- narracao: E o interessante: boa parte disso não vem da cafeína. O café é uma das maiores fontes de antioxidantes da dieta ocidental, principalmente ácidos clorogênicos. Por isso o descafeinado também aparece nos estudos.
-- imagem_busca: coffee grounds powder texture
+- narracao: Uma única batata-doce alaranjada já cobre com folga a vitamina A do dia. É das fontes mais baratas e eficientes que existem para visão, pele e imunidade.
+- imagem_busca: orange sweet potato cut close up vegetable
 
 ## Cena 04
-- narracao: A cafeína entra na parte do foco: ela bloqueia o sinal de cansaço no cérebro. E há pesquisas ligando o consumo regular a menor risco de doenças neurodegenerativas com o avançar da idade.
-- imagem_busca: person drinking coffee morning routine
+- narracao: Cozida na água, carga glicêmica mais baixa. Assada, o amido converte e fica mais doce, de absorção mais rápida — mesma batata, efeitos diferentes.
+- imagem_busca: boiled and baked sweet potato comparison
+- curto: sim
 
 ## Cena 05
-- narracao: Agora o erro mais comum: água fervendo. Água a 100 graus queima o pó e extrai o amargo. O ideal é entre 90 e 96 graus. Desligue o fogo e espere uns 30 segundos antes de despejar. Só isso muda o sabor.
-- imagem_busca: pouring water coffee filter brewing
+- narracao: Então escolha pelo objetivo: cozida e resfriada para controle de açúcar e saciedade, porque o resfriamento ainda forma amido resistente. Assada, quando você quer energia mais rápida, como antes de um treino.
+- imagem_busca: boiled sweet potato meal prep container
 
 ## Cena 06
-- narracao: E guarde o pó em pote fechado, fora da geladeira. Café absorve cheiro e umidade como esponja. Geladeira é o pior lugar possível.
-- imagem_busca: coffee storage jar kitchen counter
+- narracao: E não descasque. A casca concentra fibra e antioxidantes. Lave bem com escovinha e cozinhe com ela. Perde-se muito jogando fora só por costume.
+- imagem_busca: sweet potato skin washed brush vegetable
 
 ## Cena 07
-- narracao: Uma dica de rotina: cafeína dura horas no corpo. Se você dorme mal, corte o café depois das duas da tarde. Não é o café que atrapalha o sono, é o horário dele.
-- imagem_busca: clock afternoon coffee cup table
+- narracao: E tem um detalhe pouco conhecido: as folhas da batata-doce são comestíveis e nutritivas, refogadas como couve. É um vegetal que dá duas colheitas no mesmo pé.
+- imagem_busca: sweet potato leaves plant green
 
 ## Cena 08
-- narracao: Avisos: grávidas devem limitar cafeína e falar com o médico — arritmia ou pressão descontrolada também. O problema quase nunca é o café, é o açúcar nele.
+- narracao: Dois avisos: ela é fonte de carboidrato — a porção importa pra quem controla açúcar. E é rica em oxalato, cuidado com histórico de pedra nos rins.
 - imagem_busca: doctor consultation patient talking
 - aviso_tela: Conteúdo informativo. Não substitui orientação médica.
 - curto: sim
 
 ## Cena 09
-- narracao: Até quatro xícaras, água quente mas não fervendo, e nada depois das duas. O café saiu de vilão e virou um dos melhores hábitos que você já tinha.
-- imagem_busca: coffee cup morning light kitchen
+- narracao: Escolhe a alaranjada, cozinha com casca, e decide entre cozida ou assada conforme o que você quer dela. Não é milagre, é comida boa e barata.
+- imagem_busca: orange sweet potato dish plate healthy meal
 - curto: sim
