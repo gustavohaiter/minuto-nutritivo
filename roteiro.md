@@ -1,44 +1,44 @@
-# OS BENEFÍCIOS DA BATATA-DOCE
+# OS BENEFÍCIOS DA CENOURA
 Tipo: educativo
-Miniatura: 1 | O JEITO DE COZINHAR MUDA TUDO NA BATATA-DOCE
+Miniatura: 1 | CENOURA E VISÃO NOTURNA: A MENTIRA DE GUERRA
 
 ## Cena 01
-- narracao: Ela virou símbolo de dieta e academia. Mas o jeito como você cozinha muda completamente o efeito dela no corpo — e quase ninguém sabe disso.
-- imagem_busca: sweet potato orange flesh root vegetable
+- narracao: A história de que cenoura melhora a visão nasceu de propaganda de guerra — mas tinha um fundo de verdade.
+- imagem_busca: fresh carrots orange root vegetable
 - curto: sim
 
 ## Cena 02
-- narracao: Primeiro: nem toda batata-doce é igual. A de polpa alaranjada é riquíssima em betacaroteno, que vira vitamina A. A de polpa branca ou amarela, mais comum no Brasil, tem bem menos. A roxa tem antocianinas, igual às frutas escuras.
-- imagem_busca: sweet potato varieties purple orange white
+- narracao: Durante a Segunda Guerra, os britânicos espalharam que seus pilotos enxergavam no escuro por comerem muita cenoura. Era disfarce para esconder o radar que eles tinham acabado de desenvolver.
+- imagem_busca: wwii airplane vintage historical
 
 ## Cena 03
-- narracao: Uma única batata-doce alaranjada já cobre com folga a vitamina A do dia. É das fontes mais baratas e eficientes que existem para visão, pele e imunidade.
-- imagem_busca: orange sweet potato cut close up vegetable
-
-## Cena 04
-- narracao: Cozida na água, carga glicêmica mais baixa. Assada, o amido converte e fica mais doce, de absorção mais rápida — mesma batata, efeitos diferentes.
-- imagem_busca: boiled and baked sweet potato comparison
+- narracao: Cenoura é rica em betacaroteno, que vira vitamina A — essencial pra visão noturna. Não dá superpoder, mas a falta dela prejudica enxergar no escuro.
+- imagem_busca: carrot sliced orange flesh close up
 - curto: sim
 
+## Cena 04
+- narracao: E aqui está o que quase ninguém sabe: a cenoura cozida entrega mais betacaroteno que a crua. O calor rompe as paredes celulares e libera o pigmento. É um dos poucos vegetais assim.
+- imagem_busca: cooked carrots pan vegetable
+
 ## Cena 05
-- narracao: Então escolha pelo objetivo: cozida e resfriada para controle de açúcar e saciedade, porque o resfriamento ainda forma amido resistente. Assada, quando você quer energia mais rápida, como antes de um treino.
-- imagem_busca: boiled sweet potato meal prep container
+- narracao: E, como ele é lipossolúvel, precisa de gordura para ser absorvido. Cenoura cozida com um fio de azeite rende muito mais que cenoura crua no palitinho sozinha.
+- imagem_busca: carrots olive oil cooking vegetable
 
 ## Cena 06
-- narracao: E não descasque. A casca concentra fibra e antioxidantes. Lave bem com escovinha e cozinhe com ela. Perde-se muito jogando fora só por costume.
-- imagem_busca: sweet potato skin washed brush vegetable
+- narracao: Isso não quer dizer que a crua não presta. Ela tem mais fibra intacta e é ótimo lanche. O ideal é alternar entre as duas formas.
+- imagem_busca: carrot sticks snack plate vegetable
 
 ## Cena 07
-- narracao: E tem um detalhe pouco conhecido: as folhas da batata-doce são comestíveis e nutritivas, refogadas como couve. É um vegetal que dá duas colheitas no mesmo pé.
-- imagem_busca: sweet potato leaves plant green
+- narracao: Duas dicas: guarde sem as folhas, porque elas continuam puxando água da raiz e murcham tudo. E não guarde perto de maçã ou banana, que o gás delas amarga a cenoura.
+- imagem_busca: storing carrots fridge vegetable drawer
 
 ## Cena 08
-- narracao: Dois avisos: ela é fonte de carboidrato — a porção importa pra quem controla açúcar. E é rica em oxalato, cuidado com histórico de pedra nos rins.
+- narracao: Um aviso curioso: comer muita cenoura por muito tempo pode deixar a pele amarelada, principalmente nas mãos. É inofensivo e reversível — chama-se carotenodermia.
 - imagem_busca: doctor consultation patient talking
 - aviso_tela: Conteúdo informativo. Não substitui orientação médica.
 - curto: sim
 
 ## Cena 09
-- narracao: Escolhe a alaranjada, cozinha com casca, e decide entre cozida ou assada conforme o que você quer dela. Não é milagre, é comida boa e barata.
-- imagem_busca: orange sweet potato dish plate healthy meal
+- narracao: Cozida com azeite rende mais, crua é ótimo lanche, e não, ela não vai te dar visão noturna — mas ajuda mais do que você imaginava.
+- imagem_busca: carrots dish cooked meal vegetable
 - curto: sim
